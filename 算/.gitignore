@@ -1,0 +1,19 @@
+# colcon / cmake build outputs
+build/
+install/
+log/
+sim/gz_plugins/build/
+sim/gz_plugins/install/
+
+# Python
+__pycache__/
+*.pyc
+
+# Recorder output
+demo/frames/
+frames/
+*.jpg
+*.png.tmp
+
+# Local notes
+.DS_Store
